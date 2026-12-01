@@ -4,8 +4,6 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:B8860B&height=200&section=header&text=Mohit%20Nirmal&fontSize=60&fontColor=FFF5D6&fontAlignY=40&desc=Third%20Year%20AI%20and%20ML%20Student%20at%20Nirma%20University&descSize=18&descAlignY=65" alt="Mohit Nirmal"/>
 
-<h1>Mohit Nirmal</h1>
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=D4AF37&center=true&vCenter=true&width=600&lines=Open+Source+Contributor;AI+and+ML+Enthusiast;Software+Developer;Agentic+RAG+Developer;Competitive+Programmer" alt="Open Source Contributor"/>
 
 <br/>
