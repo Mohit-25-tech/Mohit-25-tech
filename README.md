@@ -420,6 +420,22 @@ Uncomment this section only if the SVG file exists in your repository.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:D4AF37,100:0D1117&height=3&animation=fadeIn" alt="Divider"/>
 
+
+<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+
+### Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohit-25-tech/Mohit-25-tech/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mohit-25-tech/Mohit-25-tech/output/github-snake.svg"/>
+  <img width="100%" alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/Mohit-25-tech/Mohit-25-tech/output/github-snake-dark.svg"/>
+</picture>
+
+</div>
+
+
 <!-- ==================== ACHIEVEMENTS ==================== -->
 
 ## Achievements
