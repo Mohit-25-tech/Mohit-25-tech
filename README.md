@@ -60,6 +60,7 @@ I enjoy investigating bugs, understanding complex codebases, implementing focuse
 <img src="https://img.shields.io/badge/ONNX_RUNTIME-111111?style=for-the-badge&logo=onnx&logoColor=D4AF37"/>
 <img src="https://img.shields.io/badge/SUPABASE-111111?style=for-the-badge&logo=supabase&logoColor=D4AF37"/>
 <img src="https://img.shields.io/badge/LANGFLOW-111111?style=for-the-badge&logoColor=D4AF37"/>
+<img src="https://img.shields.io/badge/XGBOOST-111111?style=for-the-badge&logoColor=D4AF37&color=111111&labelColor=111111"/>
 
 <br/>
 
@@ -77,6 +78,14 @@ I enjoy investigating bugs, understanding complex codebases, implementing focuse
 | [#199357](https://github.com/pytorch/pytorch/pull/199357) | Fixed stale function/class scope handling in Dynamo's source-name cache for one-line definitions. | ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
 | [#199650](https://github.com/pytorch/pytorch/pull/199650) | Added batched CSR support to CUDA `bmm` and `baddbmm`, including regression tests for sparse matrix operations. | ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
 | [#199522](https://github.com/pytorch/pytorch/pull/199522) | Replaced Unicode ONNX export progress markers with ASCII-safe alternatives and added strict-cp1252 regression coverage. | ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
+
+### XGBoost
+
+**R · Gradient Boosting · Early Stopping · Regression Testing**
+
+| Contribution | Description | Status |
+| :--- | :--- | :---: |
+| [#12646](https://github.com/dmlc/xgboost/pull/12646) | Fixed incorrect verbose early-stopping output during continued training by recovering the correct best-iteration evaluation scores and adding regression tests. | ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
 
 ### Microsoft ONNX Runtime
 
