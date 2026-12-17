@@ -75,10 +75,10 @@ I enjoy investigating bugs, understanding complex codebases, implementing focuse
 
 | Contribution | Description | Status |
 | :--- | :--- | :---: |
-| [#199357](https://github.com/pytorch/pytorch/pull/199357) | Fixed stale function/class scope handling in Dynamo's source-name cache for one-line definitions. | ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
-| [#199650](https://github.com/pytorch/pytorch/pull/199650) | Added batched CSR support to CUDA `bmm` and `baddbmm`, including regression tests for sparse matrix operations. | ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
-| [#199522](https://github.com/pytorch/pytorch/pull/199522) | Replaced Unicode ONNX export progress markers with ASCII-safe alternatives and added strict-cp1252 regression coverage. | ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
-| [#207893](https://github.com/pytorch/pytorch/pull/207893) | Fixed negative dimension handling in sparse softmax backward and added regression coverage. | ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
+| [#199357](https://github.com/pytorch/pytorch/commit/479e2b59bebcc8f65283548837332b1ad42f99c3) | Fixed stale Dynamo function/class scopes for one-line definitions and added regression tests. | ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
+| [#199650](https://github.com/pytorch/pytorch/commit/d4462daf77e806b13b468d00e2b66d02a7d236de) | Added CUDA batched CSR support for `bmm` and `baddbmm` with regression coverage. | ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
+| [#199522](https://github.com/pytorch/pytorch/commit/c30854d3404913a2e8a72cdd4d97972646f72c51) | Replaced Unicode ONNX export progress markers with ASCII-safe alternatives and added strict-cp1252 regression coverage. | ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
+| [#207893](https://github.com/pytorch/pytorch/commit/d69d0d99649f05b782681d62bbcc92b5e57ea132) | Fixed negative-dimension gradients in sparse softmax and log_softmax backward on CPU/CUDA, with regression tests. | ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
 
 ### XGBoost
 
