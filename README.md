@@ -78,6 +78,7 @@ I enjoy investigating bugs, understanding complex codebases, implementing focuse
 | [#199357](https://github.com/pytorch/pytorch/pull/199357) | Fixed stale function/class scope handling in Dynamo's source-name cache for one-line definitions. | ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
 | [#199650](https://github.com/pytorch/pytorch/pull/199650) | Added batched CSR support to CUDA `bmm` and `baddbmm`, including regression tests for sparse matrix operations. | ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
 | [#199522](https://github.com/pytorch/pytorch/pull/199522) | Replaced Unicode ONNX export progress markers with ASCII-safe alternatives and added strict-cp1252 regression coverage. | ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
+| [#207893](https://github.com/pytorch/pytorch/pull/207893) | Fixed negative dimension handling in sparse softmax backward and added regression coverage. | ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
 
 ### XGBoost
 
