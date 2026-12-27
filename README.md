@@ -207,6 +207,39 @@ I enjoy investigating bugs, understanding complex codebases, implementing focuse
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+<h3 align="center">DataPilot</h3>
+<p align="center"><b>AI-Powered Conversational Database Analytics</b></p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi&logoColor=D4AF37"/>
+<img src="https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=D4AF37"/>
+<img src="https://img.shields.io/badge/LangGraph-111111?style=flat-square&logoColor=D4AF37"/>
+<img src="https://img.shields.io/badge/MCP-111111?style=flat-square&logoColor=D4AF37"/>
+<img src="https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=D4AF37"/>
+<img src="https://img.shields.io/badge/Langfuse-111111?style=flat-square&logoColor=D4AF37"/>
+<img src="https://img.shields.io/badge/AWS_EC2-111111?style=flat-square&logo=amazonwebservices&logoColor=D4AF37"/>
+</p>
+
+- Natural-language database analytics using LangGraph agents, MCP tools and SQLGlot AST validation for read-only SQL execution.
+- Dynamic PostgreSQL connections, encrypted credentials, Supabase authentication and interactive analytics dashboards.
+- Multi-provider LLM routing, fallback handling, execution tracing and estimated model costs with Langfuse.
+- Deployed on AWS EC2 with Docker, ECR, GitHub Actions and HTTPS; validated with 417 automated tests and 11 production regression checks.
+
+<p align="center">
+<a href="https://github.com/Mohit-25-tech/DataPilot">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-111111?style=for-the-badge&logo=github&logoColor=D4AF37"/>
+</a>
+<a href="https://datapilot-ai.duckdns.org">
+<img src="https://img.shields.io/badge/LIVE_DEMO-B8860B?style=for-the-badge&logo=googlechrome&logoColor=FFF5D6&labelColor=111111"/>
+</a>
+</p>
+
+</td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 <h3 align="center">ResearchMind AI</h3>
