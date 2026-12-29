@@ -58,6 +58,7 @@ Contributing to software correctness, regression testing, machine learning infra
 | | [#199522](https://github.com/pytorch/pytorch/commit/c30854d3404913a2e8a72cdd4d97972646f72c51) — ASCII-safe ONNX export progress reporting | Contributed |
 | | [#207893](https://github.com/pytorch/pytorch/commit/d69d0d99649f05b782681d62bbcc92b5e57ea132) — Sparse softmax negative-dimension gradients | Contributed |
 | **XGBoost** | [#12646](https://github.com/dmlc/xgboost/pull/12646) — Early-stopping evaluation correctness | Merged |
+| **LightGBM** | [#7617](https://github.com/lightgbm-org/LightGBM/pull/7617) — Fix cross-validation best-iteration accounting when using `init_model` | Merged |
 | **Microsoft ONNX Runtime** | [#33273](https://github.com/microsoft/onnxruntime/pull/33273) — CPU OneHot fractional-index correctness | Merged |
 | **Supabase Python SDK** | [#1706](https://github.com/supabase/supabase-py/pull/1706) — Functions client SSL verification | Merged |
 | | [#1722](https://github.com/supabase/supabase-py/pull/1722) — Preserve Functions client timeout | Merged |
