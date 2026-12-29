@@ -3,7 +3,11 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:164E63,100:0D1117&height=115&section=header&text=Mohit%20Nirmal&fontSize=38&fontColor=E2E8F0&fontAlignY=46&desc=Open%20Source%20%7C%20AI%20%26%20ML%20%7C%20Software%20Engineering&descSize=14&descAlignY=78" alt="Mohit Nirmal"/>
+<h1>Mohit Nirmal</h1>
+
+<h3>AI & ML Undergraduate | Open Source Contributor | Software Developer</h3>
+
+<p>Building reliable software across AI, backend engineering and developer infrastructure.</p>
 
 <img src="https://komarev.com/ghpvc/?username=Mohit-25-tech&label=Profile%20Views&color=0891B2&style=flat-square" alt="Profile Views"/>
 <img src="https://img.shields.io/github/followers/Mohit-25-tech?label=Followers&color=0891B2&style=flat-square" alt="Followers"/>
@@ -11,17 +15,27 @@
 
 </div>
 
+---
+
 <!-- ==================== ABOUT ==================== -->
 
 ## About Me
 
-Third-year **AI & ML undergraduate at Nirma University**, building reliable software at the intersection of artificial intelligence, backend engineering and developer infrastructure.
+I am a third-year **B.Tech Artificial Intelligence & Machine Learning student at Nirma University**, passionate about building reliable, scalable and intelligent software systems.
 
-- **Building:** DataPilot — conversational database analytics.
-- **Maintaining:** FailMatrix — open-source CI failure intelligence.
-- **Contributing:** ML frameworks, inference engines and research tooling.
+My interests lie at the intersection of **software engineering, machine learning infrastructure, backend development and agentic AI**.
 
-Open to **Software Engineering, Backend and AI/ML internships**.
+- **Open Source:** Contributing to PyTorch, XGBoost, Microsoft ONNX Runtime, Supabase, Langflow and ML4SCI.
+- **Building:** DataPilot — an AI-powered conversational database analytics platform using LangGraph and MCP.
+- **Maintaining:** FailMatrix — an open-source CI failure intelligence CLI published on PyPI.
+- **Engineering Interests:** ML frameworks, inference systems, distributed systems, API reliability and developer tooling.
+- **AI Interests:** Agentic workflows, hybrid RAG, LLM orchestration and intelligent automation.
+- **Problem Solving:** Solved 500+ DSA problems and achieved Pupil on Codeforces.
+- **Academics:** Maintaining a 9.03/10 CGPA at Nirma University.
+
+I enjoy investigating complex bugs, understanding large codebases, implementing focused solutions and writing regression tests that improve software reliability.
+
+Open to **Software Engineering, Backend, AI/ML and Generative AI internship opportunities**.
 
 <!-- ==================== OPEN SOURCE ==================== -->
 
@@ -29,12 +43,20 @@ Open to **Software Engineering, Backend and AI/ML internships**.
 
 Contributing to software correctness, regression testing, machine learning infrastructure and research systems.
 
+<div align="center">
+
+<img src="https://img.shields.io/badge/Contributions-13-0891B2?style=flat-square&logo=git&logoColor=white&labelColor=161B22"/>
+<img src="https://img.shields.io/badge/Organizations-6-0891B2?style=flat-square&logo=github&logoColor=white&labelColor=161B22"/>
+
+</div>
+
 | Organization | Contribution | Status |
 |:---|:---|:---:|
-| **PyTorch** | [#199357](https://github.com/pytorch/pytorch/pull/199357) — Dynamo function and class scope correctness | Contributed |
-| | [#199650](https://github.com/pytorch/pytorch/pull/199650) — CUDA batched CSR support for `bmm` and `baddbmm` | Contributed |
-| | [#199522](https://github.com/pytorch/pytorch/pull/199522) — ASCII-safe ONNX export progress reporting | Contributed |
-| | [#207893](https://github.com/pytorch/pytorch/pull/207893) — Sparse softmax negative-dimension gradients | Contributed |
+
+| **PyTorch** | [#199357](https://github.com/pytorch/pytorch/commit/479e2b59bebcc8f65283548837332b1ad42f99c3) — Dynamo function and class scope correctness | Contributed |
+| | [#199650](https://github.com/pytorch/pytorch/commit/d4462daf77e806b13b468d00e2b66d02a7d236de) — CUDA batched CSR support for `bmm` and `baddbmm` | Contributed |
+| | [#199522](https://github.com/pytorch/pytorch/commit/c30854d3404913a2e8a72cdd4d97972646f72c51) — ASCII-safe ONNX export progress reporting | Contributed |
+| | [#207893](https://github.com/pytorch/pytorch/commit/d69d0d99649f05b782681d62bbcc92b5e57ea132) — Sparse softmax negative-dimension gradients | Contributed |
 | **XGBoost** | [#12646](https://github.com/dmlc/xgboost/pull/12646) — Early-stopping evaluation correctness | Merged |
 | **Microsoft ONNX Runtime** | [#33273](https://github.com/microsoft/onnxruntime/pull/33273) — CPU OneHot fractional-index correctness | Merged |
 | **Supabase Python SDK** | [#1706](https://github.com/supabase/supabase-py/pull/1706) — Functions client SSL verification | Merged |
@@ -45,19 +67,88 @@ Contributing to software correctness, regression testing, machine learning infra
 | | [#244](https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/244) — Prevent holdout leakage in normalization | Merged |
 | | [#396](https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/396) — CNN pooling architecture documentation | Merged |
 
-[Explore all my open-source pull requests →](https://github.com/pulls?q=is%3Apr+author%3AMohit-25-tech)
+<div align="center">
+
+<a href="https://github.com/pulls?q=is%3Apr+author%3AMohit-25-tech">
+<img src="https://img.shields.io/badge/View_All_My_Pull_Requests-161B22?style=for-the-badge&logo=github&logoColor=22D3EE"/>
+</a>
+
+</div>
 
 <!-- ==================== TECH STACK ==================== -->
 
 ## Tech Stack
 
-| Domain | Technologies |
-|:---|:---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=python,cpp,ts,js&theme=dark" height="32" alt="Python, C++, TypeScript, JavaScript"/> |
-| **AI & ML** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" height="32" alt="PyTorch, TensorFlow, Scikit-learn"/> &nbsp; ONNX · LangGraph · MCP |
-| **Full Stack** | <img src="https://skillicons.dev/icons?i=fastapi,react,nextjs,flask&theme=dark" height="32" alt="FastAPI, React, Next.js, Flask"/> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,supabase,redis,mongodb&theme=dark" height="32" alt="PostgreSQL, Supabase, Redis, MongoDB"/> |
-| **Infrastructure** | <img src="https://skillicons.dev/icons?i=aws,docker,linux,git,githubactions&theme=dark" height="32" alt="AWS, Docker, Linux, Git, GitHub Actions"/> |
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=22D3EE)
+![C++](https://img.shields.io/badge/C%2B%2B-161B22?style=flat-square&logo=cplusplus&logoColor=22D3EE)
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=22D3EE)
+![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=22D3EE)
+![SQL](https://img.shields.io/badge/SQL-161B22?style=flat-square&logo=postgresql&logoColor=22D3EE)
+
+**Frontend & Backend**
+
+![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=22D3EE)
+![Next.js](https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=22D3EE)
+![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=22D3EE)
+![Flask](https://img.shields.io/badge/Flask-161B22?style=flat-square&logo=flask&logoColor=22D3EE)
+![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=22D3EE)
+![Express.js](https://img.shields.io/badge/Express.js-161B22?style=flat-square&logo=express&logoColor=22D3EE)
+![Streamlit](https://img.shields.io/badge/Streamlit-161B22?style=flat-square&logo=streamlit&logoColor=22D3EE)
+![REST APIs](https://img.shields.io/badge/REST_APIs-161B22?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-161B22?style=flat-square&logo=jsonwebtokens&logoColor=22D3EE)
+
+**Artificial Intelligence & Machine Learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-161B22?style=flat-square&logo=pytorch&logoColor=22D3EE)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-161B22?style=flat-square&logo=tensorflow&logoColor=22D3EE)
+![Keras](https://img.shields.io/badge/Keras-161B22?style=flat-square&logo=keras&logoColor=22D3EE)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-161B22?style=flat-square&logo=scikitlearn&logoColor=22D3EE)
+![Pandas](https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=22D3EE)
+![NumPy](https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=22D3EE)
+![ONNX](https://img.shields.io/badge/ONNX-161B22?style=flat-square&logo=onnx&logoColor=22D3EE)
+![CUDA](https://img.shields.io/badge/CUDA-161B22?style=flat-square&logo=nvidia&logoColor=22D3EE)
+
+**Generative AI & Retrieval Systems**
+
+![LangChain](https://img.shields.io/badge/LangChain-161B22?style=flat-square&logo=langchain&logoColor=22D3EE)
+![LangGraph](https://img.shields.io/badge/LangGraph-161B22?style=flat-square&logo=langgraph&logoColor=22D3EE)
+![MCP](https://img.shields.io/badge/MCP-161B22?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-161B22?style=flat-square)
+![Hybrid RAG](https://img.shields.io/badge/Hybrid_RAG-161B22?style=flat-square)
+![BM25](https://img.shields.io/badge/BM25-161B22?style=flat-square)
+![RRF](https://img.shields.io/badge/RRF-161B22?style=flat-square)
+![Transformers](https://img.shields.io/badge/Transformers-161B22?style=flat-square&logo=huggingface&logoColor=22D3EE)
+![Langfuse](https://img.shields.io/badge/Langfuse-161B22?style=flat-square)
+
+**Databases & Storage**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=22D3EE)
+![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=22D3EE)
+![Redis](https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=22D3EE)
+![SQLite](https://img.shields.io/badge/SQLite-161B22?style=flat-square&logo=sqlite&logoColor=22D3EE)
+![Supabase](https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=22D3EE)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-161B22?style=flat-square)
+
+**Cloud, DevOps & Developer Tools**
+
+![AWS](https://img.shields.io/badge/AWS-161B22?style=flat-square&logo=amazonwebservices&logoColor=22D3EE)
+![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=22D3EE)
+![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=22D3EE)
+![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=22D3EE)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161B22?style=flat-square&logo=githubactions&logoColor=22D3EE)
+![Pytest](https://img.shields.io/badge/Pytest-161B22?style=flat-square&logo=pytest&logoColor=22D3EE)
+![Ruff](https://img.shields.io/badge/Ruff-161B22?style=flat-square&logo=ruff&logoColor=22D3EE)
+![Vercel](https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=22D3EE)
+![Render](https://img.shields.io/badge/Render-161B22?style=flat-square&logo=render&logoColor=22D3EE)
+
+**Computer Science Fundamentals**
+
+![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-161B22?style=flat-square)
+![OOP](https://img.shields.io/badge/OOP-161B22?style=flat-square)
+![DBMS](https://img.shields.io/badge/DBMS-161B22?style=flat-square)
+![OS](https://img.shields.io/badge/Operating_Systems-161B22?style=flat-square)
 
 <!-- ==================== PROJECTS ==================== -->
 
